@@ -1,65 +1,44 @@
 # React + Tailwind Starter
 
-A modern starter template using React, TypeScript, Vite, and Tailwind CSS.
+**React 18, TypeScript, Vite and Tailwind CSS with one page to replace.**
 
-## Features
-
-- ⚡️ Vite for fast development and builds
-- 🎨 Tailwind CSS for utility-first styling
-- 📝 TypeScript for type safety
-- ⚛️ React 18 with modern hooks
-- 🔧 ESLint and TypeScript ESLint for code quality
-- 🎯 Absolute imports
-- 🔥 Hot Module Replacement (HMR)
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js (v16 or higher)
-- npm (v7 or higher)
-
-### Installation
-
-1. Clone the repository:
 ```bash
-git clone https://github.com/brendan-in-tech/react-tailwind-starter.git
-cd react-tailwind-starter
-```
-
-2. Install dependencies:
-```bash
-npm install
-```
-
-3. Start the development server:
-```bash
+git clone https://github.com/brendan-in-tech/react-tailwind-starter.git my-app
+cd my-app
+npm ci
 npm run dev
 ```
 
-4. Open [http://localhost:5173](http://localhost:5173) in your browser.
+Open <http://localhost:5173> and edit `src/App.tsx`. Changes show without a reload.
 
-## Available Scripts
+## What is in it
 
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build
-- `npm run lint` - Run ESLint
+| Path | What it is |
+|---|---|
+| `src/App.tsx` | The page: a counter button |
+| `src/components/Player/Player.tsx` | An example component |
+| `src/utils/` | Formatting and helper functions |
+| `tailwind.config.js` | Tailwind settings |
+| `vite.config.ts` | Vite settings |
 
-## Project Structure
+## Commands
 
-```
-react-tailwind-starter/
-├── src/
-│   ├── components/     # React components
-│   ├── App.tsx        # Main App component
-│   ├── main.tsx       # Application entry point
-│   └── index.css      # Global styles and Tailwind imports
-├── public/            # Static assets
-├── index.html         # HTML entry point
-└── package.json       # Project dependencies and scripts
+| Command | State today |
+|---|---|
+| `npm run dev` | Starts the development server |
+| `npm run build` | Fails: `src/App.tsx` imports `React` without using it. Delete line 1 and it builds |
+| `npm run lint` | Fails: there is no ESLint configuration file |
+| `npm run preview` | Serves a finished build |
+
+## Before you start a project from it
+
+`node_modules` is committed, so the clone is large. To remove it from Git:
+
+```bash
+echo node_modules >> .gitignore
+git rm -r -q --cached node_modules
 ```
 
 ## License
 
-MIT 
+No `LICENSE` file yet. The previous README said MIT.
