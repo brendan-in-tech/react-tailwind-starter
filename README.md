@@ -2,6 +2,8 @@
 
 **React 18, TypeScript, Vite and Tailwind CSS with one page to replace.**
 
+<p align="center"><img src="docs/screenshot.png" width="760" alt="The starter page you replace"></p>
+
 ```bash
 git clone https://github.com/brendan-in-tech/react-tailwind-starter.git my-app
 cd my-app
